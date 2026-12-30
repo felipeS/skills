@@ -18,6 +18,11 @@ Found by comparing translated sermons sentence by sentence with the original. Mo
 | Spätestens dort sahen sie | கண்டிருப்பார்கள் | A fact becomes a guess | அங்கே கண்டார்கள் |
 | hinaus in die Gegend von Betanien | பகுதிக்கு வெளியே | "Outside the area" | பெத்தானியாவின் பகுதிவரைக்கும் |
 | Darum geht es hier nicht | ஆகவே ... அதுவல்ல | "Therefore" was added | இங்கே காரியம் அதுவல்ல |
+| der verheißene König Israels / the promised king of Israel | வாக்குத்தத்தம்பண்ணப்பட்ட இஸ்ரவேலின் ராஜா | "King of the promised Israel" | இஸ்ரவேலுக்கு வாக்குத்தத்தம்பண்ணப்பட்ட ராஜா |
+| ans Kreuz genagelt / nailed to the cross | ஆணிகளால் அடித்தார்கள் | "Beat him with nails" | சிலுவையில் ஆணியடித்தார்கள் |
+| Opfer eines Unrechts / victim | பலி | A sacrifice | பாதிக்கப்பட்டவர் |
+| Ein Turm wurde oft gebaut (a custom) | ஒரு கோபுரம் அடிக்கடி கட்டப்பட்டது | One tower, again and again | கோபுரங்கள் பெரும்பாலும் கட்டப்பட்டன |
+| Ich durfte Zeugnis geben / I got to testify | முடிந்தது | "Was able to" | சாட்சி கொடுக்கும் வாய்ப்பு எனக்குக் கிடைத்தது |
 | wo wir Nöte haben / in distress | தேவைகள்; நெருக்கங்கள் | "Needs"; "closeness" to readers today | இக்கட்டுகள், துன்பங்கள் |
 
 ## Who is meant
@@ -37,6 +42,7 @@ Found by comparing translated sermons sentence by sentence with the original. Mo
 | Schwerpunkt / emphasis | அழுத்தம் | முக்கியமான கருத்து, சிறப்பாக வலியுறுத்தப்படுகிறது |
 | genau hier / exactly here | சரியாக | இந்த இடத்தில்தான் |
 | Er kann den Dienst nicht tun | ஆசாரியன் செய்ய முடியவில்லை | ஆசாரியனால் செய்ய முடியவில்லை |
+| Wir können sehen / we can see | நாம் பார்க்க முடிகிறது, நாம் பார்க்க முடிந்தது | நம்மால் பார்க்க முடிகிறது, நம்மால் பார்க்க முடிந்தது |
 | X bedeutet nicht, dass / X does not mean | X என்பது ... அர்த்தமல்ல | X என்பதற்கு ... என்று அர்த்தமல்ல |
 | so wie ihr ihn habt gehen sehen | எப்படிப் போனதை நீங்கள் கண்டீர்களோ | அவர் போனதை நீங்கள் எப்படிக் கண்டீர்களோ, அப்படியே |
 | einer fehlt / one is missing | குறைவுபடுகிறார் | ஒருவர் அங்கே இல்லை |
@@ -52,5 +58,33 @@ Found by comparing translated sermons sentence by sentence with the original. Mo
 - "Da lesen wir" and "sagt er" are the speaker's words. Close the quotation before them and open it again.
 - When the speaker offers a second translation of a phrase, the two must differ in Tamil as well, or the remark makes no sense.
 - An English or Greek term needs its meaning in Tamil the first time, not only its sound.
+- In Matthew 16:18 the Tamil Bible has கல். Keep it in the quotation. Where the speaker contrasts Petros, the stone, with petra, the rock, use கன்மலை for petra.
 - In Acts 1:10-11 the disciples look into வானம், the sky, as the Tamil Bible has it. பரலோகம் is where Jesus is.
 - In Luke 23:47 the centurion says இந்த மனுஷன். Do not make the Bible's own words more respectful.
+
+## Words that German transcripts often get wrong
+
+| Transcript | Often was |
+|---|---|
+| Liebe Schwester, liebe Schwestern | Liebe Geschwister: அன்பான சகோதர சகோதரிகளே |
+| Lehre | leere, or the other way round |
+| alle Erde | alle Ehre |
+| Mund | Bund |
+| a statement that contradicts the verse just read | the same with "nicht" |
+
+Change the word only where the sentence makes no sense otherwise.
+
+## Where German Bibles count differently
+
+| German | Tamil and English |
+|---|---|
+| Psalms whose heading is verse 1 | one verse earlier, sometimes two |
+| Jesaja 9:5 | Isaiah 9:6 |
+| Jeremia 9:22-23 | Jeremiah 9:23-24 |
+| Daniel 3:31-33; 4:1 | Daniel 4:1-3; 4:4 |
+| Joel 3:1-5; chapter 4 | Joel 2:28-32; chapter 3 |
+| Jona 2:1 | Jonah 1:17 |
+| Micha 5:1 | Micah 5:2 |
+| Maleachi 3:19-24 | Malachi 4:1-6 |
+
+This is for looking verses up. In the translation keep the number that the speaker names.

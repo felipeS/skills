@@ -34,7 +34,7 @@ Then read, in full:
 node "SKILL_DIR/scripts/tamil.mjs" verse "Kol 1:15-20" "Röm 8:34" "John 3:16"
 ```
 
-Look up the main passage and every verse of which the text quotes a sentence or more, in as few calls as possible. The verses you asked for carry a `*`. The others are there because the Tamil Bible often moves a clause into a neighbouring verse. German Bibles count the heading of some psalms as verse 1, so there the text may be one or two verses earlier.
+Look up the main passage and every verse of which the text quotes a sentence or more, in as few calls as possible. The verses you asked for carry a `*`. The others are there because the Tamil Bible often moves a clause into a neighbouring verse. The Tamil Bible counts chapters and verses like English Bibles. German ones differ in some places, which `references/pitfalls.md` lists; look those up under the English number.
 
 If the lookup fails, go on from memory and tell the user.
 
@@ -59,15 +59,17 @@ If you are interrupted, continue with the first part that has no `.ta.txt`.
 - Translate everything. Do not summarize, explain, soften or add.
 - Keep who does what, negations, numbers, "often" or "always", and what is certain or only possible.
 - If a statement about doctrine is unclear, keep to its words. Do not settle it yourself.
-- Transcripts come from speech recognition. Where a word is obviously misheard, translate what was meant, which the rest of the text tells you. "Nein, Gott! Gebt ihm ein neues Gewand" was "Nein, Gott gibt ihm ein neues Gewand": God himself does it.
+- Transcripts come from speech recognition. Where a word is obviously misheard, translate what was meant, which the rest of the text tells you. "Nein, Gott! Gebt ihm ein neues Gewand" was "Nein, Gott gibt ihm ein neues Gewand": God himself does it. A quoted verse shows best what was said, even where the transcript lost a "nicht". Names are misheard too: compare them with a list of the speakers if the user has one.
 - Where a speaker starts a sentence twice, translate the finished sentence. Drop "äh" and similar sounds. When they correct themselves, keep the correction.
 - Correct a slip of the tongue when the text itself or the quoted verse shows what was meant: a wrong chapter number, or "Peter, who betrayed him" for Peter, who denied him. Mention it to the user at the end.
+- Where the speaker mixes languages, everything becomes Tamil. Tamil words that the transcript wrote by ear in Latin letters get their proper Tamil spelling.
 - If a sentence stays garbled, give the part that is clear in a complete Tamil sentence. Never write fragments.
 
 ### Language
 
 - Write the clear, respectful Tamil of Protestant churches, in Tamil sentences rather than German or English word order. Spoken warmth stays: a sermon is not an essay.
 - Render idioms by what they mean.
+- A plural subject has a plural verb: இவை நடக்கின்றன, not இவை நடக்கிறது. Only quotations keep the older singular of the Tamil Bible.
 - One word for each recurring term, one wording for each verse, one form of address, through the whole text.
 - God, Jesus and the Holy Spirit always have honorific forms (அவர், தம்முடைய). In prayers address God as the Tamil Bible does, with நீர், உம்மை, உம்முடைய, never with நீ or நீங்கள்.
 - Address listeners with நீங்கள். "We" is நாம் when the listeners are included and நாங்கள் when they are not, as in prayers to God.
